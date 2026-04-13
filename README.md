@@ -9,3 +9,10 @@ A ferramenta gerou diferentes formatos de resposta, incluindo resumos, relatóri
 Esse processo permitiu desenvolver habilidades de curadoria de informações, pensamento crítico e engenharia de prompts.
 
 O caderno temático foi nomeado como “Benjamin Graham: The Evolution of Value Investing Strategies”, representando o tema central de estudo.
+
+## 🔗 NotebookLM (Ferramenta utilizada)
+
+O caderno temático foi desenvolvido utilizando o NotebookLM como ferramenta de estudo.
+
+Acesse aqui:
+https://notebooklm.google.com/notebook/1acee8f0-0dad-4822-a232-5ef9631c7b5e
